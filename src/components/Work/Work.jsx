@@ -263,7 +263,7 @@ const projects = [
     demo: 'https://products-api-frontend.vercel.app/',
     code: 'https://github.com/asenadaniel/productsAPIFrontend',
     apiCode: 'https://github.com/asenadaniel/productsAPI',
-    tech: ['React', 'REST API', 'Express.js'],
+    tech: ['React', 'Node.js', 'Express.js'],
   },
   {
     title: 'iPrescribe',
@@ -272,7 +272,7 @@ const projects = [
     image: iprescribe,
     demo: 'https://iprescribe-five.vercel.app/',
     code: 'https://github.com/asenadaniel/iprescribe',
-    tech: ['React', 'JavaScript'],
+    tech: ['React', 'Material-UI'],
   },
   {
     title: 'VolumeUp Agency',
@@ -281,7 +281,7 @@ const projects = [
     image: agency,
     demo: 'https://volume-up.vercel.app/',
     code: 'https://github.com/asenadaniel/VolumeUP',
-    tech: ['React', 'Tailwind CSS'],
+    tech: ['React','Next.js', 'Tailwind CSS'],
   },
   {
     title: 'Ticket Generator',
@@ -290,7 +290,7 @@ const projects = [
     image: ticket,
     demo: 'https://tidketgenerator.vercel.app/',
     code: 'https://github.com/asenadaniel/tidketgenerator',
-    tech: ['React', 'JavaScript'],
+    tech: ['React'],
   },
   {
     title: 'Food Fusion',
@@ -299,7 +299,7 @@ const projects = [
     image: work1,
     demo: 'https://food-lake-nine.vercel.app/',
     code: 'https://github.com/asenadaniel/Food',
-    tech: ['React', 'JavaScript', 'Tailwind CSS'],
+    tech: ['React', , 'Tailwind CSS'],
   },
   {
     title: 'NetTrail',
@@ -317,7 +317,7 @@ const projects = [
     image: work3,
     demo: 'https://thepizza.vercel.app/',
     code: 'https://github.com/asenadaniel/thepizza',
-    tech: ['React', 'CSS'],
+    tech: ['React', 'Tailwind CSS'],
   },
   {
     title: 'E-commerce Website',
@@ -326,7 +326,7 @@ const projects = [
     image: work4,
     demo: 'https://ecommerce-asndaniels-projects.vercel.app/',
     code: 'https://github.com/asenadaniel/ecommerce',
-    tech: ['React', 'JavaScript'],
+    tech: ['React', 'Tailwind CSS', 'Firebase'],
   },
   {
     title: 'Invoice Generator',
@@ -335,7 +335,7 @@ const projects = [
     image: invoice2,
     demo: 'https://invoice-gebnerator.vercel.app/',
     code: 'https://github.com/asenadaniel/invoiceGebnerator',
-    tech: ['React', 'JavaScript'],
+    tech: ['React', 'Tailwind CSS'],
   },
 
 ]
