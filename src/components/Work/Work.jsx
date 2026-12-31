@@ -290,7 +290,7 @@ const projects = [
     image: ticket,
     demo: 'https://tidketgenerator.vercel.app/',
     code: 'https://github.com/asenadaniel/tidketgenerator',
-    tech: ['React'],
+    tech: ['React', 'Tailwind CSS'],
   },
   {
     title: 'Food Fusion',
