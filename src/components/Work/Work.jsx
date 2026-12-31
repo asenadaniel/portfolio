@@ -263,7 +263,7 @@ const projects = [
     demo: 'https://products-api-frontend.vercel.app/',
     code: 'https://github.com/asenadaniel/productsAPIFrontend',
     apiCode: 'https://github.com/asenadaniel/productsAPI',
-    tech: ['React', 'REST API'],
+    tech: ['React', 'REST API', 'Express.js'],
   },
   {
     title: 'iPrescribe',
@@ -386,7 +386,7 @@ function Work() {
                   src={project.image}
                   alt={`${project.title} project preview`}
                   loading="lazy"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500 "
                 />
 
                 <span className="absolute top-4 left-4 bg-[#0a192f]/90 text-cyan-400 text-xs font-semibold px-3 py-1.5 rounded-full">
