@@ -8,6 +8,7 @@ import ticket from '../../assets/ticket.jpg'
 import agency from '../../assets/Agency.jpg'
 import iprescribe from '../../assets/iprescribe.jpg'
 import ProductApi from '../../assets/ProductApi.jpg'
+import therapy from '../../assets/Therapy.png'
 
 const projects = [
   {
@@ -92,6 +93,15 @@ const projects = [
     apiCode: 'https://github.com/asenadaniel/productsAPI',
     tech: ['React', 'REST API'],
   },
+{
+  title: 'Therapy',
+  category: 'Full-Stack Project',
+  description: 'A therapy website featuring service information, engaging UI and content management with Sanity CMS.',
+  image: therapy, 
+  demo: 'https://therapy-seven-gray.vercel.app/',
+  code: 'https://github.com/asenadaniel/therapy',
+  tech: ['Next.js', 'Tailwind CSS', 'Sanity CMS'],
+},
 ]
 
 function Work() {
